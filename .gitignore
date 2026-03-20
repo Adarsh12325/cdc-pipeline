@@ -1,0 +1,32 @@
+# Bytecode & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environments
+.env
+.venv/
+
+# Docker volumes (runtime data)
+*_data/
+volumes/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+
+# Postgres runtime (NOT config/init)
+postgres-init/data/
+postgres-config/data/

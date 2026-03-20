@@ -1,0 +1,15 @@
+﻿{
+  \"name\": \"products-connector\",
+  \"config\": {
+    \"connector.class\": \"io.debezium.connector.postgresql.PostgresConnector\",
+    \"database.hostname\": \"postgres\",
+    \"database.port\": \"5432\",
+    \"database.user\": \"user\",
+    \"database.password\": \"password\",
+    \"database.dbname\": \"products_db\",
+    \"database.server.name\": \"pg-server\",
+    \"table.include.list\": \"public.products\",
+    \"plugin.name\": \"pgoutput\",
+    \"slot.name\": \"debezium_slot\"
+  }
+}
